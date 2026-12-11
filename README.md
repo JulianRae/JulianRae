@@ -4,11 +4,11 @@
 
 - [Active Directory Home Lab](https://github.com/JulianRae/JulianRae)
   
-<h2> 📄Certifications</h2>
+<h2>📄 Certifications</h2>
 
 - [CompTIA Security+](https://credly.com/badges/01ddf119-97cd-470d-98e9-fc54ebe0f12f/public_url)
 
-<h2>📺 Popular YouTube Videos</h2>
+<h2>📺 YouTube Videos</h2>
 
 - [My Active Directory Home Lab (Tutorial)](https://www.youtube.com)
 
